@@ -1093,3 +1093,25 @@ ano;mes;cod_ibge;municipio;agravo;fonte;situacao;quantidade;Nucleo de Defesa
 2026;10;3306206;Vassouras;Tuberculose (propriedade);SISBRAVET;foco;1;VASSOURAS
 2026;10;3306206;Vassouras;Brucelose;SISBRAVET;foco;1;VASSOURAS
 2026;10;3301603;Duas Barras;Aethina tumida;Lab. oficial (MAPA);caso;1;CORDEIRO
+2026;11;3300704;Cabo Frio;AIE;Lab. credenciado;caso;1;ARARUAMA
+2026;11;3301900;Itaboraí;AIE;Lab. credenciado;caso;1;NITEROI
+2026;11;3303500;Nova Iguaçu;AIE;Lab. credenciado;caso;1;RIO DE JANEIRO
+2026;11;3303906;Petrópolis;AIE;Lab. credenciado;caso;1;PETRÓPOLIS
+2026;11;3304110;Porto Real;AIE;Lab. credenciado;caso;3;RESENDE
+2026;11;3304557;Rio de Janeiro;AIE;Lab. credenciado;caso;1;RIO DE JANEIRO
+2026;11;3304904;São Gonçalo;AIE;Lab. credenciado;caso;1;NITEROI
+2026;11;3305554;Seropédica;AIE;Lab. credenciado;caso;2;RIO DE JANEIRO
+2026;11;3300605;Bom Jesus do Itabapoana;Cisticercose;SIAPEC;foco;1;BOM JESUS DO ITABAPOANA
+2026;11;3304409;Rio Claro;Cisticercose;SIAPEC;foco;1;PIRAÍ
+2026;11;3304557;Rio de Janeiro;Cisticercose;SIAPEC;foco;3;RIO DE JANEIRO
+2026;11;3300407;Barra Mansa;Tuberculose (abate);SIAPEC;foco;1;BARRA MANSA
+2026;11;3300605;Bom Jesus do Itabapoana;Tuberculose (abate);SIAPEC;foco;4;BOM JESUS DO ITABAPOANA
+2026;11;3301009;Campos dos Goytacazes;Tuberculose (abate);SIAPEC;foco;8;CAMPOS DOS GOYTACAZES
+2026;11;3303005;Miracema;Tuberculose (abate);SIAPEC;foco;1;SANTO ANTÔNIO DE PÁDUA
+2026;11;3304102;Porciúncula;Tuberculose (abate);SIAPEC;foco;1;NATIVIDADE
+2026;11;3304706;Santo Antônio de Pádua;Tuberculose (abate);SIAPEC;foco;4;SANTO ANTÔNIO DE PÁDUA
+2026;11;3304805;São Fidélis;Tuberculose (abate);SIAPEC;foco;1;SÃO FIDELIS
+2026;11;3306206;Vassouras;Tuberculose (abate);SIAPEC;foco;1;VASSOURAS
+2026;11;3304508;Rio das Flores;Brucelose;SISBRAVET;foco;1;VALENÇA
+2026;11;3300407;Barra Mansa;Raiva;Lab. oficial (PESAGRO);caso;1;BARRA MANSA
+2026;11;3304003;Piraí;Raiva;Lab. oficial (PESAGRO);caso;1;PIRAÍ
